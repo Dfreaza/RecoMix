@@ -6,7 +6,7 @@ RecoMix é uma **plataforma web de entretenimento** onde os usuários podem expl
 
 ## Funcionalidades
 
-* Criar e gerir uma **watchlist pessoal** de filmes, séries, animes e jogos.
+* Criar e gerir uma **watchlist pessoal** de filmes, séries e jogos.
 * Marcar conteúdos como:
 
   * A ver
